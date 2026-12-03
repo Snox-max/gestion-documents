@@ -1,0 +1,17 @@
+[
+  {
+    "username": "admin",
+    "password": "$2b$10$kw9vUbtQMl1ZizNh5g1.nOyn6ycALDlt0ZB2y3UL9WQeCzb7cSAHK",
+    "role": "admin"
+  },
+  {
+    "username": "editor",
+    "password": "$2b$10$VM4sU/dhmV9IsCcA2BFBjein0xX7KdH/ddtNzMolPFdGb2NgmSvjq",
+    "role": "editor"
+  },
+  {
+    "username": "reader",
+    "password": "$2b$10$0SI.O.6FcP4d8zo0aWR3TOpjmWX95oBLMsN6mgmKoc8Sm.2Kdr4g2",
+    "role": "reader"
+  }
+]

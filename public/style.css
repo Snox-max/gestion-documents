@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+#app{
+    display:none;
+}
+
+input{
+    padding:8px;
+    margin:5px;
+}
+
+button{
+    padding:8px;
+    cursor:pointer;
+}
+
+li{
+    margin:10px 0;
+}
